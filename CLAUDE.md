@@ -21,5 +21,9 @@ This app uses jimbo-ui, and jimbo-ui is binding (rules J1–J6): use only its sh
 - Stop at the last green commit if the window runs low.
 - At the end: tests green, push, update HANDOFF.md and CHANGELOG.md, then update the progress deck (Slides artifact "traqfreq: build phases", https://claude.ai/artifact/4xm8KY4kxsi36oa9gEToMe: `status`, the phase slide, `log`). Then copy the deck into the repo: read its `project/deck.json`, `project/deck.css` and `project/slides/*.html` into `docs/deck/` (same names, without `project/`), run `node scripts/build-deck.mjs`, and commit them with the session's docs. At the end of each phase, check that `docs/deck` matches the artifact.
 
-## Docs (jimbo-explain)
-This repo's docs follow jimbo-explain (`docs/explain/`, `jimbo-explain.json`). When a change adds, removes or changes a feature, dependency, integration, roadmap item or key decision, update the matching doc and facts in the same change, and move `synced` to HEAD. Check with the jimbo-explain skill's `scripts/check.mjs`.
+## Docs
+This repo's feature list and user guide are its note in the Obsidian vault: `/Volumes/jimbos-sloppydrive/obsidian/vaults/jimbo/Apps/traqfreq.md`
+(on the Mac mini's drive). When a change adds, removes or changes a feature, how something is used, or how it's deployed, update that note
+in the same piece of work and set its `reviewed` date. Keep its headings (Features, User guide, Upkeep, Related) and write it
+for the person using it, not as a changelog. If the drive isn't mounted, say the note still needs updating; never create the path.
+`docs/explain/` and `jimbo-explain.json` are the older docs, kept for reference: don't update them unless asked.
