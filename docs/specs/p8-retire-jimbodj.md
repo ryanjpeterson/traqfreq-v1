@@ -141,7 +141,7 @@ drives.
   set empty mount an empty `./data/no-legacy` and read nothing of jimbo-dj's (unset: as before). `scripts/dev.py
   retired` makes `data/dev/retired/` from the seed (aged a week, the gates' answers marked "not checked"), and
   `run --retired` serves it without jimbo-dj's file.
-- **T77** After the live retirement: P8's gate record in HANDOFF, `docs/explain` and the deck; anything T76's crawl
+- **T77** After the live retirement: P8's gate record in HANDOFF, the Obsidian vault and the deck; anything T76's crawl
   found; the data folder's last step written out for Ryan. If nothing is left, T77 is folded into T76.
 
 The other nine directions as skins: a later phase, planned when Ryan asks.
