@@ -2,7 +2,7 @@
 
 The redesign of jimbo-dj, run beside it on the Mac mini (jimbo-dj :4490, traqfreq :4492, over Tailscale). See `CLAUDE.md` for how to run and test, and `HANDOFF.md` for where the build stands.
 
-How and why it works: `Apps/traqfreq.md` in the Obsidian vault (`/Volumes/jimbos-sloppydrive/obsidian/vaults/jimbo`).
+How and why it works: `Apps/traqfreq/traqfreq.md` in the Obsidian vault (`/Volumes/jimbos-sloppydrive/obsidian/vaults/jimbo`).
 
 ## Local dev on realistic data
 
